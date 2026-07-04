@@ -52,7 +52,10 @@ def extract_attributes(document: dict[str, Any]) -> dict[str, Any]:
     if not data:
         return {}
     if isinstance(data, list):
-        return [item.get("attributes", {}) | {"id": item.get("id"), "type": item.get("type")} for item in data]
+        return [
+            item.get("attributes", {}) | {"id": item.get("id"), "type": item.get("type")}
+            for item in data
+        ]
     attrs = dict(data.get("attributes") or {})
     if data.get("id") is not None:
         attrs["id"] = data["id"]

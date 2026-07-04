@@ -4,8 +4,6 @@ from __future__ import annotations
 
 from typing import Any
 
-from prowler_rest_sdk.resources._base import BaseResource
-
 
 class OverviewsResource:
     """Aggregated dashboard summaries."""

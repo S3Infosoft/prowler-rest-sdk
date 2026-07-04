@@ -10,8 +10,8 @@ from prowler_rest_sdk._http import DEFAULT_BASE_URL, HTTPClient
 from prowler_rest_sdk.resources import (
     ApiKeysResource,
     AttackPathsScansResource,
-    ComplianceOverviewsResource,
     CloudResourcesResource,
+    ComplianceOverviewsResource,
     FindingGroupsResource,
     FindingsResource,
     IntegrationsResource,

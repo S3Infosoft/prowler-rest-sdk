@@ -1,6 +1,5 @@
 """Tests for the Prowler client."""
 
-import httpx
 import pytest
 
 from prowler_rest_sdk import ProwlerClient

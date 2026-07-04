@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any, Iterator
+from collections.abc import Iterator
+from typing import Any
 
 from prowler_rest_sdk._jsonapi import build_request_body
 from prowler_rest_sdk._pagination import build_query_params, iter_items, iter_pages
